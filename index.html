@@ -196,6 +196,21 @@ section{padding:5.5rem 0}
 .about-card h3{font-size:1rem;color:var(--green);margin-bottom:.6rem}
 .about-card p{font-family:var(--sans);font-size:.87rem;color:var(--text);line-height:1.6}
 
+/* services */
+.svc-group{margin-bottom:1.8rem}
+.svc-group:last-of-type{margin-bottom:0}
+.svc-group-title{font-size:.8rem;font-weight:400;color:var(--muted);letter-spacing:.02em;margin-bottom:.8rem}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.svc-grid .svc-card:only-child{grid-column:1/-1}
+@media (max-width:860px){ .svc-grid{grid-template-columns:1fr} }
+.svc-card{border:1px solid var(--line);border-radius:12px;padding:1.3rem;background:var(--panel-2);transition:border-color .25s,transform .25s}
+.svc-card:hover{border-color:var(--line-strong);transform:translateY(-3px)}
+.svc-card .k{font-size:.74rem;color:var(--muted);margin-bottom:.6rem}
+.svc-card h4{font-size:1rem;font-weight:700;line-height:1.2;color:var(--green);margin:0 0 .6rem}
+.svc-card p{font-family:var(--sans);font-size:.87rem;color:var(--text);line-height:1.6}
+.svc-cta{margin-top:1.8rem;font-size:.88rem;color:var(--muted)}
+.svc-cta a{color:var(--green);border-bottom:1px dashed var(--line-strong)}
+
 /* timeline */
 .log{border:1px solid var(--line);border-radius:12px;background:var(--panel-2);padding:1rem 1.1rem;font-size:.84rem;overflow-x:auto}
 .log-cmd{color:var(--muted);margin-bottom:.8rem;white-space:nowrap}
@@ -279,6 +294,7 @@ body.pal-open{overflow:hidden}
     <a class="brand" href="#top" aria-label="Virtual Traders — back to top">virtualtradrs@github<span class="dim">:~$</span></a>
     <nav class="nav-links" aria-label="Sections">
       <a class="nav-link" href="#projects"><span class="b">[</span> projects <span class="b">]</span></a>
+      <a class="nav-link" href="#services"><span class="b">[</span> services <span class="b">]</span></a>
       <a class="nav-link" href="#about"><span class="b">[</span> about <span class="b">]</span></a>
       <a class="nav-link" href="#timeline"><span class="b">[</span> timeline <span class="b">]</span></a>
       <a class="nav-link" href="#contact"><span class="b">[</span> contact <span class="b">]</span></a>
@@ -479,6 +495,57 @@ body.pal-open{overflow:hidden}
         </article>
 
       </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 id="services-title">// services</h2>
+        <span class="rule" aria-hidden="true"></span>
+        <span class="tag">[ cybersecurity + IT ]</span>
+      </div>
+      <p class="sec-sub reveal">Cybersecurity and IT services from Virtual Traders — the same engineering that goes into the open-source repos above, offered as engagements.</p>
+
+      <div class="svc-group reveal">
+        <h3 class="svc-group-title">// cybersecurity</h3>
+        <div class="svc-grid">
+          <article class="svc-card">
+            <div class="k">/01 — security</div>
+            <h4>Cybersecurity Solutions</h4>
+            <p>End-to-end threat protection and security audits to safeguard your digital assets.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="svc-group reveal">
+        <h3 class="svc-group-title">// IT services</h3>
+        <div class="svc-grid">
+          <article class="svc-card">
+            <div class="k">/01 — consulting</div>
+            <h4>IT Consulting</h4>
+            <p>Strategic technology planning to align your infrastructure with your business goals.</p>
+          </article>
+          <article class="svc-card">
+            <div class="k">/02 — product</div>
+            <h4>SaaS Development</h4>
+            <p>Scalable cloud-based software solutions designed for high performance and user experience.</p>
+          </article>
+          <article class="svc-card">
+            <div class="k">/03 — data</div>
+            <h4>Business Analytics</h4>
+            <p>Extracting actionable insights from data to drive growth and market research precision.</p>
+          </article>
+          <article class="svc-card">
+            <div class="k">/04 — infrastructure</div>
+            <h4>Network &amp; Recovery</h4>
+            <p>Robust network support with bulletproof backup and disaster recovery systems.</p>
+          </article>
+        </div>
+      </div>
+
+      <p class="svc-cta reveal">Have an engagement in mind? Write to <a href="mailto:virtualtradrs@gmail.com">virtualtradrs@gmail.com</a>.</p>
     </div>
   </section>
 
@@ -844,6 +911,7 @@ body.pal-open{overflow:hidden}
   var sectionItems = [
     { kind: 'section', label: 'home', icon: '&#8962;', target: '#home' },
     { kind: 'section', label: 'open source projects', icon: '&#9656;', target: '#projects' },
+    { kind: 'section', label: 'services', icon: '&#9656;', target: '#services' },
     { kind: 'section', label: 'what this profile is about', icon: '&#9656;', target: '#about' },
     { kind: 'section', label: 'timeline', icon: '&#9656;', target: '#timeline' },
     { kind: 'section', label: 'contact', icon: '&#9656;', target: '#contact' }
