@@ -1,238 +1,956 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- 🔥 VIRAL SEO & SOCIAL MEDIA TAGS START 🔥 -->
-    <title>Virtual Traders | Next-Gen Quantum-AI Trading & Cybersecurity 2026</title>
-    <meta name="description" content="Pioneering Quantum-AI Consulting, Agentic AI Workflows, Zero-Trust Cybersecurity, and Automated Trading Bots.">
-    <meta name="keywords" content="AI Trading Bots, Quantum AI, Agentic AI, Zero-Trust Cybersecurity, Micro-SaaS, IT Consulting 2026">
-    
-    <!-- WhatsApp, LinkedIn & Facebook Preview Tags -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://virtualtradrs.github.io/">
-    <meta property="og:title" content="The Future of Trading & Tech is Here 🚀 | Virtual Traders">
-    <meta property="og:description" content="Discover how Quantum-AI and Agentic Workflows are changing the market. Get our Free 2026 Tech Blueprint today!">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1639322537228-f710d846310a?auto=format&fit=crop&q=80&w=1200">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virtual Traders — 15 years building trading systems &amp; security tooling</title>
+<meta name="description" content="Virtual Traders — 15 years building trading systems &amp; security tooling. Six open-source repos: a daily Bitcoin market-data pipeline, an algorithmic trading bot roadmap, and cybersecurity and ethical hacking learning paths.">
+<meta name="author" content="Virtual Traders">
+<meta name="theme-color" content="#000000">
 
-    <!-- Twitter / X Preview Tags -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:title" content="The Future of Trading & Tech is Here 🚀 | Virtual Traders">
-    <meta property="twitter:description" content="Discover how Quantum-AI and Agentic Workflows are changing the market.">
-    <meta property="twitter:image" content="https://images.unsplash.com/photo-1639322537228-f710d846310a?auto=format&fit=crop&q=80&w=1200">
-    <!-- 🔥 VIRAL SEO & SOCIAL MEDIA TAGS END 🔥 -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
-        
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #050505;
-            color: #ffffff;
-            overflow-x: hidden;
-        }
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://virtualtradrs.github.io/">
+<meta property="og:title" content="Virtual Traders — 15 years building trading systems &amp; security tooling">
+<meta property="og:description" content="Six open-source repos: a daily Bitcoin market-data pipeline, a trading-bot roadmap, and cybersecurity learning paths.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1639322537228-f710d846310a?auto=format&fit=crop&q=80&w=1200">
 
-        .glass {
-            background: rgba(255, 255, 255, 0.03);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            transition: all 0.3s ease;
-        }
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Virtual Traders — 15 years building trading systems &amp; security tooling">
+<meta name="twitter:description" content="Six open-source repos: a daily Bitcoin market-data pipeline, a trading-bot roadmap, and cybersecurity learning paths.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1639322537228-f710d846310a?auto=format&fit=crop&q=80&w=1200">
 
-        .glass:hover {
-            background: rgba(255, 255, 255, 0.07);
-            border-color: #00d4ff;
-            transform: translateY(-5px);
-        }
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='19' fill='%2300ff88' text-anchor='middle'%3E%3E_%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
-        .gradient-text {
-            background: linear-gradient(90deg, #00d4ff, #0055ff, #9d00ff);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
+<style>
+:root{
+  --bg:#000000;
+  --panel:#050b07;
+  --panel-2:#030604;
+  --green:#00ff88;
+  --green-soft:#35d98a;
+  --text:#c9f4dd;
+  --muted:#7fa68f;
+  --cyan:#37c8ff;
+  --line:rgba(0,255,136,.22);
+  --line-strong:rgba(0,255,136,.45);
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:var(--mono);font-size:15px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+::selection{background:rgba(0,255,136,.28);color:#eafff4}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.2;margin:0;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
 
-        .hero-glow {
-            position: absolute;
-            width: 300px;
-            height: 300px;
-            background: radial-gradient(circle, rgba(0, 212, 255, 0.2) 0%, transparent 70%);
-            z-index: -1;
-        }
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-9999px;top:0;background:var(--green);color:#000;padding:.6rem 1rem;z-index:200;font-weight:700}
+.skip:focus{left:8px;top:8px}
 
-        .btn-primary {
-            background: linear-gradient(90deg, #00d4ff, #0055ff);
-            transition: opacity 0.3s;
-        }
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.muted{color:var(--muted)}
+.accent{color:var(--green)}
 
-        .btn-primary:hover {
-            opacity: 0.8;
-        }
-    </style>
+/* ---------- nav ---------- */
+.nav{
+  position:sticky;top:0;z-index:60;background:rgba(0,0,0,.86);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-in{max-width:var(--maxw);margin:0 auto;padding:.6rem 20px;display:flex;align-items:center;gap:1rem}
+.brand{font-weight:700;color:var(--green);white-space:nowrap;font-size:.92rem}
+.brand .dim{color:var(--muted);font-weight:400}
+.nav-links{display:flex;gap:.35rem;margin-left:auto;align-items:center;flex-wrap:wrap}
+.nav-links a{color:var(--text);font-size:.85rem;padding:.3rem .55rem;border-radius:6px;border:1px solid transparent}
+.nav-links a:hover{color:var(--green);border-color:var(--line);text-decoration:none;background:rgba(0,255,136,.06)}
+.nav-links a .b{color:var(--muted)}
+.nav-status{font-size:.78rem;color:var(--green);display:flex;align-items:center;gap:.4rem;white-space:nowrap}
+.blip{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.kbtn{
+  font-family:var(--mono);font-size:.78rem;color:var(--muted);background:transparent;
+  border:1px solid var(--line);border-radius:6px;padding:.3rem .55rem;cursor:pointer;
+}
+.kbtn:hover{color:var(--green);border-color:var(--line-strong);background:rgba(0,255,136,.06)}
+@media (max-width:820px){
+  .nav-links .nav-link{display:none}
+  .nav-status{display:none}
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:calc(100svh - 56px);display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
+#rain{position:absolute;inset:0;width:100%;height:100%;opacity:.15;pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(60% 60% at 30% 40%,rgba(0,255,136,.07),transparent 70%)}
+.hero-in{position:relative;z-index:1;width:100%;max-width:var(--maxw);margin:0 auto;padding:3.5rem 20px 4rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.term{background:var(--panel);border:1px solid var(--line-strong);border-radius:12px;
+  box-shadow:0 0 0 1px rgba(0,255,136,.06),0 24px 60px -24px rgba(0,255,136,.35);overflow:hidden}
+.term-bar{display:flex;align-items:center;gap:.5rem;padding:.55rem .8rem;border-bottom:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(0,255,136,.07),transparent)}
+.dot{width:11px;height:11px;border-radius:50%;display:inline-block}
+.dot.r{background:#ff5f56}.dot.y{background:#ffbd2e}.dot.g{background:#27c93f}
+.term-title{color:var(--muted);font-size:.76rem;margin-left:.4rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.term-ctl{margin-left:auto;color:var(--muted);font-size:.72rem;letter-spacing:.1em;white-space:nowrap;flex-shrink:0}
+@media (max-width:560px){ .term-ctl{display:none} }
+.term-body{padding:1rem 1.05rem 1.1rem;font-size:.9rem;min-height:260px}
+.boot .ln{white-space:pre-wrap;word-break:break-word}
+.boot .cmd{color:#eafff4}
+.boot .cmd .p{color:var(--green)}
+.boot .out{color:var(--green)}
+.boot .out.cy{color:var(--cyan)}
+.boot .out.dim{color:var(--muted)}
+.boot .gap{height:.55rem}
+.term-input-line{display:flex;align-items:center;gap:.5rem;margin-top:.2rem}
+.prompt{color:var(--green);font-weight:700}
+.term-input{flex:1;background:transparent;border:0;outline:none;color:#eafff4;font-family:var(--mono);font-size:.9rem;caret-color:var(--green);min-width:0}
+.term-input::placeholder{color:#4c6b5c}
+.cursor{display:inline-block;width:9px;height:1.05em;background:var(--green);animation:blink 1.05s steps(1,end) infinite;vertical-align:-.18em}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.term-hint{color:#4c6b5c;font-size:.72rem;margin-top:.55rem}
+
+.hero-copy .eyebrow{color:var(--muted);font-size:.8rem;letter-spacing:.12em;margin-bottom:.9rem}
+.hero-copy h1{font-size:clamp(2rem,5.2vw,3.4rem);color:var(--green);text-shadow:0 0 26px rgba(0,255,136,.35)}
+.hero-copy h1 .cur{color:var(--cyan)}
+.hero-copy .lede{margin-top:1rem;color:var(--text);font-size:1rem;max-width:44ch}
+.hero-copy .lede .hl{color:var(--cyan)}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1.05rem;border-radius:8px;
+  border:1px solid var(--line-strong);color:var(--green);background:rgba(0,255,136,.05);
+  font-family:var(--mono);font-size:.86rem;transition:background .2s,transform .2s,box-shadow .2s}
+.btn:hover{background:rgba(0,255,136,.14);text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 24px -12px rgba(0,255,136,.7)}
+.btn.solid{background:var(--green);color:#001b0e;border-color:var(--green);font-weight:700}
+.btn.solid:hover{background:#4dffab}
+.hero-note{margin-top:1.1rem;font-size:.76rem;color:var(--muted)}
+.hero-note kbd{font-family:var(--mono);border:1px solid var(--line);border-radius:4px;padding:.05rem .32rem;color:var(--green-soft)}
+@media (max-width:940px){
+  .hero-in{grid-template-columns:1fr;gap:2rem;padding-top:2.4rem}
+  .hero-copy{order:-1}
+  .term-body{min-height:0}
+}
+@media (max-width:560px){ .term-body{font-size:.82rem;padding:.8rem} .hero-in{padding:1.6rem 16px 2.6rem} }
+
+/* ---------- sections ---------- */
+section{padding:5.5rem 0}
+.sec-head{display:flex;align-items:center;gap:1rem;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.2rem,3vw,1.6rem);color:var(--green);white-space:nowrap}
+.sec-head .rule{flex:1;height:1px;background:linear-gradient(90deg,var(--line-strong),transparent)}
+.sec-head .tag{font-size:.78rem;color:var(--muted)}
+.sec-sub{color:var(--muted);font-size:.88rem;margin:-1.2rem 0 2rem;max-width:70ch}
+@media (max-width:640px){ .sec-head .tag{display:none} .sec-head h2{white-space:normal} }
+
+/* stats */
+.stats{padding:2.6rem 0;border-bottom:1px solid var(--line);background:linear-gradient(180deg,transparent,rgba(0,255,136,.03))}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{text-align:center;padding:1rem .5rem;border:1px solid var(--line);border-radius:10px;background:var(--panel-2)}
+.stat .num{font-size:clamp(1.7rem,4.6vw,2.5rem);font-weight:700;color:var(--green);text-shadow:0 0 20px rgba(0,255,136,.3);font-variant-numeric:tabular-nums}
+.stat .lbl{font-size:.76rem;color:var(--muted);margin-top:.25rem}
+@media (max-width:700px){ .stats-grid{grid-template-columns:repeat(2,1fr)} }
+
+/* repo cards */
+.repo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+@media (max-width:980px){ .repo-grid{grid-template-columns:repeat(2,1fr)} }
+@media (max-width:640px){ .repo-grid{grid-template-columns:1fr} }
+.repo-card{
+  position:relative;border:1px solid var(--line);border-radius:12px;background:var(--panel-2);
+  transition:border-color .25s,box-shadow .25s,transform .25s;transform-style:preserve-3d;will-change:transform;
+}
+.repo-card:hover{border-color:var(--line-strong);box-shadow:0 0 0 1px rgba(0,255,136,.15),0 18px 44px -20px rgba(0,255,136,.6)}
+.repo-card::before{content:"";position:absolute;inset:0;border-radius:12px;pointer-events:none;opacity:0;
+  background:radial-gradient(280px circle at var(--mx,50%) var(--my,0%),rgba(0,255,136,.12),transparent 70%);transition:opacity .3s}
+.repo-card:hover::before{opacity:1}
+.repo-link{display:flex;flex-direction:column;height:100%;padding:1.15rem 1.15rem 1.05rem;color:inherit}
+.repo-link:hover{text-decoration:none}
+.repo-top{display:flex;align-items:center;justify-content:space-between;font-size:.74rem;color:var(--muted);margin-bottom:.9rem}
+.repo-top .idx{color:var(--green-soft)}
+.repo-icon{width:38px;height:38px;color:var(--green);margin-bottom:.75rem}
+.repo-icon svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.repo-card h3{font-size:1rem;color:var(--green);margin-bottom:.55rem;word-break:break-word}
+.repo-card:hover h3{color:#6bffb8}
+.repo-desc{color:var(--text);font-family:var(--sans);font-size:.86rem;line-height:1.55;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:1rem}
+.chip{font-size:.7rem;color:var(--cyan);border:1px solid rgba(55,200,255,.3);border-radius:5px;padding:.1rem .4rem;background:rgba(55,200,255,.05)}
+.repo-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin-top:1rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.75rem;color:var(--muted)}
+.repo-meta .m{display:inline-flex;align-items:center;gap:.3rem}
+.repo-meta svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.repo-meta .go{margin-left:auto;color:var(--green)}
+.live-dot{width:6px;height:6px;border-radius:50%;background:var(--green);display:inline-block;margin-right:.3rem;vertical-align:middle;opacity:.9}
+.live-off{opacity:.4}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+@media (max-width:860px){ .about-grid{grid-template-columns:1fr} }
+.about-card{border:1px solid var(--line);border-radius:12px;padding:1.3rem;background:var(--panel-2);transition:border-color .25s,transform .25s}
+.about-card:hover{border-color:var(--line-strong);transform:translateY(-3px)}
+.about-card .k{font-size:.74rem;color:var(--muted);margin-bottom:.6rem}
+.about-card h3{font-size:1rem;color:var(--green);margin-bottom:.6rem}
+.about-card p{font-family:var(--sans);font-size:.87rem;color:var(--text);line-height:1.6}
+
+/* timeline */
+.log{border:1px solid var(--line);border-radius:12px;background:var(--panel-2);padding:1rem 1.1rem;font-size:.84rem;overflow-x:auto}
+.log-cmd{color:var(--muted);margin-bottom:.8rem;white-space:nowrap}
+.log-cmd .p{color:var(--green)}
+.log-line{display:grid;grid-template-columns:auto auto 1fr;gap:.9rem;padding:.42rem .35rem;border-radius:6px;white-space:nowrap}
+.log-line:hover{background:rgba(0,255,136,.05)}
+.log-line .sha{color:var(--cyan)}
+.log-line .dt{color:var(--muted)}
+.log-line .msg{white-space:normal;color:var(--text)}
+.log-line .msg .r{color:var(--green-soft)}
+@media (max-width:620px){
+  .log-line{grid-template-columns:auto 1fr;gap:.25rem .7rem;white-space:normal;padding:.55rem .3rem}
+  .log-line .msg{grid-column:1/-1}
+  .log-cmd{white-space:normal}
+}
+
+/* contact */
+.contact{border:1px solid var(--line-strong);border-radius:14px;background:var(--panel);
+  padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:0 24px 60px -30px rgba(0,255,136,.5)}
+@media (max-width:820px){ .contact{grid-template-columns:1fr;padding:1.4rem} }
+.contact h3{font-size:clamp(1.15rem,3vw,1.5rem);color:var(--green);margin-bottom:.6rem}
+.contact p{color:var(--text);font-family:var(--sans);font-size:.9rem;line-height:1.6;max-width:46ch}
+.contact .mail{display:inline-block;margin-top:1.1rem;font-size:clamp(.9rem,2.6vw,1.1rem);color:var(--green);border-bottom:1px dashed var(--line-strong);padding-bottom:.1rem}
+.share-box .lbl{font-size:.74rem;color:var(--muted);margin-bottom:.7rem}
+.share{display:flex;flex-wrap:wrap;gap:.55rem}
+.share a{display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);border-radius:8px;
+  padding:.5rem .75rem;font-size:.8rem;color:var(--text);background:rgba(0,255,136,.03);transition:border-color .2s,color .2s,transform .2s}
+.share a:hover{text-decoration:none;border-color:var(--line-strong);color:var(--green);transform:translateY(-2px)}
+.share svg{width:15px;height:15px;fill:currentColor}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:2rem 0 2.6rem;color:var(--muted);font-size:.78rem}
+.foot-in{max-width:var(--maxw);margin:0 auto;padding:0 20px;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center}
+.foot-in a{color:var(--muted)}
+.foot-in a:hover{color:var(--green)}
+
+/* reveals */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+.repo-card.reveal.in{transform:none}
+
+/* command palette */
+.pal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.72);backdrop-filter:blur(3px);z-index:100;display:none}
+.pal-backdrop.open{display:block}
+.pal{position:fixed;z-index:101;left:50%;top:12vh;transform:translateX(-50%);width:min(560px,calc(100% - 28px));
+  background:var(--panel);border:1px solid var(--line-strong);border-radius:12px;overflow:hidden;
+  box-shadow:0 30px 80px -20px rgba(0,255,136,.45);display:none}
+.pal.open{display:block}
+.pal-head{display:flex;align-items:center;gap:.6rem;padding:.75rem .9rem;border-bottom:1px solid var(--line)}
+.pal-head .p{color:var(--green);font-weight:700}
+.pal-input{flex:1;background:transparent;border:0;outline:none;color:#eafff4;font-family:var(--mono);font-size:.92rem;caret-color:var(--green)}
+.pal-input::placeholder{color:#4c6b5c}
+.pal-list{list-style:none;margin:0;padding:.4rem;max-height:min(52vh,420px);overflow-y:auto}
+.pal-list li{padding:0}
+.pal-item{display:flex;align-items:center;gap:.7rem;width:100%;text-align:left;background:transparent;border:0;color:var(--text);
+  font-family:var(--mono);font-size:.86rem;padding:.55rem .65rem;border-radius:7px;cursor:pointer}
+.pal-item .kind{font-size:.68rem;color:var(--muted);margin-left:auto;white-space:nowrap}
+.pal-item .ic{color:var(--green);width:1.1em;display:inline-block}
+.pal-item[aria-selected="true"],.pal-item:hover{background:rgba(0,255,136,.1);color:var(--green);outline:none}
+.pal-empty{padding:.8rem .9rem;color:var(--muted);font-size:.82rem}
+.pal-foot{border-top:1px solid var(--line);padding:.45rem .9rem;color:var(--muted);font-size:.7rem;display:flex;gap:.9rem;flex-wrap:wrap}
+.pal-foot kbd{font-family:var(--mono);border:1px solid var(--line);border-radius:4px;padding:0 .3rem;color:var(--green-soft)}
+body.pal-open{overflow:hidden}
+
+/* reduced motion */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .reveal{opacity:1;transform:none}
+  .blip,.cursor{animation:none}
+  #rain{display:none}
+}
+</style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-    <div class="hero-glow top-0 left-0"></div>
-    <div class="hero-glow bottom-0 right-0"></div>
-
-    <nav class="flex justify-between items-center p-6 max-w-7xl mx-auto">
-        <div class="text-2xl font-extrabold tracking-tighter">VIRTUAL <span class="gradient-text">TRADERS</span></div>
-        <div class="space-x-6 hidden md:block opacity-70">
-            <a href="#services" class="hover:text-cyan-400 transition">Services</a>
-            <a href="#about" class="hover:text-cyan-400 transition">About</a>
-            <a href="mailto:virtualtradrs@gmail.com" class="hover:text-cyan-400 transition">Contact</a>
-        </div>
-        <a href="mailto:virtualtradrs@gmail.com" class="px-5 py-2 glass rounded-full text-sm font-semibold">Get Started</a>
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Virtual Traders — back to top">virtualtradrs@github<span class="dim">:~$</span></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a class="nav-link" href="#projects"><span class="b">[</span> projects <span class="b">]</span></a>
+      <a class="nav-link" href="#about"><span class="b">[</span> about <span class="b">]</span></a>
+      <a class="nav-link" href="#timeline"><span class="b">[</span> timeline <span class="b">]</span></a>
+      <a class="nav-link" href="#contact"><span class="b">[</span> contact <span class="b">]</span></a>
+      <button class="kbtn" type="button" id="palOpen" aria-haspopup="dialog">&#8984;K / /</button>
     </nav>
+    <span class="nav-status" aria-hidden="true"><span class="blip"></span>online</span>
+  </div>
+</header>
 
-    <header class="py-20 px-6 text-center max-w-4xl mx-auto">
-        <span class="text-cyan-400 text-xs font-bold tracking-[0.3em] uppercase mb-4 block">Future of Trading & Tech</span>
-        <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
-            Pioneering Next-Gen <br> <span class="gradient-text">Quantum-AI Consulting</span>
-        </h1>
-        <p class="text-gray-400 text-lg md:text-xl mb-10 max-w-2xl mx-auto font-light">
-            We specialize in advanced optimization, cybersecurity, and intelligent systems to scale your business into the quantum era.
-        </p>
-        <div class="flex flex-col md:flex-row justify-center gap-4">
-            <a href="#services" class="btn-primary px-8 py-4 rounded-xl font-bold">Explore Our Services</a>
-            <a href="mailto:virtualtradrs@gmail.com" class="glass px-8 py-4 rounded-xl font-bold">Inquire Now</a>
+<main id="main">
+  <span id="top"></span>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title" id="home">
+    <canvas id="rain" aria-hidden="true"></canvas>
+    <div class="hero-in">
+      <div class="term" role="group" aria-label="Terminal introduction">
+        <div class="term-bar" aria-hidden="true">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="term-title">virtualtradrs@github: ~/portfolio</span>
+          <span class="term-ctl">&#8212; &#9633; &#215;</span>
         </div>
-    </header>
-
-    <section id="services" class="py-20 px-6 max-w-7xl mx-auto">
-        <div class="text-center mb-16">
-            <h2 class="text-3xl font-bold mb-2">Our Specialized Ecosystem</h2>
-            <div class="w-20 h-1 bg-cyan-500 mx-auto"></div>
+        <div class="term-body">
+          <div class="boot" id="boot" aria-hidden="true"></div>
+          <form class="term-input-line" id="termForm" autocomplete="off">
+            <label class="prompt" for="termInput">$</label>
+            <input class="term-input" id="termInput" name="cmd" type="text" spellcheck="false"
+                   autocapitalize="off" autocorrect="off" placeholder="type help"
+                   aria-label="Terminal input. Type help and press Enter to see available commands.">
+            <span class="cursor" id="termCursor" aria-hidden="true"></span>
+          </form>
+          <p class="term-hint">try: whoami · ls · cat experience.txt · help</p>
         </div>
+      </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <div class="glass p-8 rounded-3xl">
-                <i class="fa-solid fa-microchip text-4xl text-cyan-400 mb-6"></i>
-                <h3 class="text-xl font-bold mb-3">Quantum-AI Consulting</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">Advanced trading optimization and next-gen algorithm development tailored for competitive markets.</p>
-            </div>
-
-            <div class="glass p-8 rounded-3xl">
-                <i class="fa-solid fa-shield-halved text-4xl text-blue-500 mb-6"></i>
-                <h3 class="text-xl font-bold mb-3">Cybersecurity Solutions</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">End-to-end threat protection and security audits to safeguard your digital assets.</p>
-            </div>
-
-            <div class="glass p-8 rounded-3xl">
-                <i class="fa-solid fa-laptop-code text-4xl text-purple-500 mb-6"></i>
-                <h3 class="text-xl font-bold mb-3">IT Consulting</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">Strategic technology planning to align your infrastructure with your business goals.</p>
-            </div>
-
-            <div class="glass p-8 rounded-3xl">
-                <i class="fa-solid fa-cloud text-4xl text-cyan-400 mb-6"></i>
-                <h3 class="text-xl font-bold mb-3">SaaS Development</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">Scalable cloud-based software solutions designed for high performance and user experience.</p>
-            </div>
-
-            <div class="glass p-8 rounded-3xl">
-                <i class="fa-solid fa-chart-line text-4xl text-blue-500 mb-6"></i>
-                <h3 class="text-xl font-bold mb-3">Business Analytics</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">Extracting actionable insights from data to drive growth and market research precision.</p>
-            </div>
-
-            <div class="glass p-8 rounded-3xl">
-                <i class="fa-solid fa-server text-4xl text-purple-500 mb-6"></i>
-                <h3 class="text-xl font-bold mb-3">Network & Recovery</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">Robust network support with bulletproof backup and disaster recovery systems.</p>
-            </div>
+      <div class="hero-copy">
+        <p class="eyebrow">// portfolio — virtualtradrs</p>
+        <h1 id="hero-title">Virtual Traders<span class="cur">_</span></h1>
+        <p class="lede">15 years building trading systems &amp; security tooling. Six open-source repos: <span class="hl">a daily Bitcoin data pipeline</span>, a trading-bot roadmap, and cybersecurity learning paths — each with real code, real docs and CI.</p>
+        <div class="cta-row">
+          <a class="btn solid" href="#projects">view projects &#8594;</a>
+          <a class="btn" href="#contact">get in touch</a>
+          <a class="btn" href="https://github.com/virtualtradrs" target="_blank" rel="noopener">github &#8599;</a>
         </div>
-    </section>
+        <p class="hero-note">Press <kbd>/</kbd> or <kbd>Ctrl</kbd>+<kbd>K</kbd> to jump anywhere.</p>
+      </div>
+    </div>
+  </section>
 
-       <!-- 🔥 VIRAL HOOK SECTION - START -->
-    <section class="py-20 px-6 max-w-5xl mx-auto text-center relative overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/10 to-purple-500/10 rounded-3xl blur-3xl"></div>
-        <div class="glass p-10 md:p-16 rounded-3xl border border-cyan-500/30 relative z-10">
-            <span class="inline-block px-4 py-1 rounded-full bg-cyan-500/10 text-cyan-400 text-xs font-bold uppercase tracking-widest mb-4">🔥 Free 2026 Resource</span>
-            <h2 class="text-3xl md:text-5xl font-extrabold mb-4">Get The 2026 Quantum-AI <span class="gradient-text">Trading Blueprint</span></h2>
-            <p class="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">
-                Agentic AI workflows, AI trading bots aur zero-trust cybersecurity — sab kuch ek free cheat sheet mein. Button dabayen aur blueprint apne inbox mein hasil karein.
-            </p>
-            <a href="mailto:virtualtradrs@gmail.com?subject=Send%20me%20the%20FREE%202026%20Quantum-AI%20Trading%20Blueprint" class="btn-primary inline-block px-10 py-4 rounded-xl font-bold">📥 Get Free Blueprint</a>
+  <!-- ============ STATS ============ -->
+  <section class="stats" aria-label="Key numbers">
+    <div class="wrap">
+      <div class="stats-grid" id="stats">
+        <div class="stat"><div class="num" data-count="15" data-suffix="+">0</div><div class="lbl">years building trading &amp; security systems</div></div>
+        <div class="stat"><div class="num" data-count="6">0</div><div class="lbl">open-source repos</div></div>
+        <div class="stat"><div class="num" data-count="730">0</div><div class="lbl">daily candles in the live BTC dataset</div></div>
+        <div class="stat"><div class="num" data-count="4">0</div><div class="lbl">roadmap repos with CI docs checks</div></div>
+      </div>
+    </div>
+  </section>
 
-            <div class="mt-10 pt-8 border-t border-white/10">
-                <p class="text-xs uppercase tracking-widest text-gray-500 mb-4">Yeh secret apne network ke sath share karein</p>
-                <div class="flex justify-center gap-4 flex-wrap">
-                    <a href="https://wa.me/?text=Check%20out%20Virtual%20Traders%20-%20Quantum-AI%20Trading%20%26%20Cybersecurity%202026%20%F0%9F%9A%80%20https%3A%2F%2Fvirtualtradrs.github.io%2F" target="_blank" class="glass px-5 py-3 rounded-xl text-sm font-semibold hover:text-green-400 transition"><i class="fa-brands fa-whatsapp mr-2"></i>WhatsApp</a>
-                    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fvirtualtradrs.github.io%2F" target="_blank" class="glass px-5 py-3 rounded-xl text-sm font-semibold hover:text-blue-400 transition"><i class="fa-brands fa-linkedin mr-2"></i>LinkedIn</a>
-                    <a href="https://twitter.com/intent/tweet?text=The%20Future%20of%20Trading%20%26%20Tech%20is%20Here%20%F0%9F%9A%80&url=https%3A%2F%2Fvirtualtradrs.github.io%2F" target="_blank" class="glass px-5 py-3 rounded-xl text-sm font-semibold hover:text-cyan-400 transition"><i class="fa-brands fa-x-twitter mr-2"></i>X (Twitter)</a>
-                    <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fvirtualtradrs.github.io%2F" target="_blank" class="glass px-5 py-3 rounded-xl text-sm font-semibold hover:text-blue-500 transition"><i class="fa-brands fa-facebook mr-2"></i>Facebook</a>
-                </div>
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 id="projects-title">// open source projects</h2>
+        <span class="rule" aria-hidden="true"></span>
+        <span class="tag">[ 6 pinned &#8594; ]</span>
+      </div>
+      <p class="sec-sub reveal">The six pinned repos on the profile. Stars and forks are pulled live from the GitHub API when you open this page; if that call fails, the numbers below stay as they were on the last check.</p>
+
+      <div class="repo-grid">
+
+        <article class="repo-card reveal" data-repo="global-btc-nodes">
+          <a class="repo-link" href="https://github.com/virtualtradrs/global-btc-nodes" target="_blank" rel="noopener">
+            <div class="repo-top"><span class="idx">/projects/01-global-btc-nodes</span><span aria-hidden="true">&#8599;</span></div>
+            <div class="repo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.4 7.4h3.3a2.3 2.3 0 0 1 0 4.6H9.4zm0 4.6h3.7a2.4 2.4 0 0 1 0 4.8H9.4zM10.9 6v1.4M13.1 6v1.4M10.9 16.8V18.2M13.1 16.8V18.2"/></svg>
             </div>
-        </div>
-    </section>
-    <!-- 🔥 VIRAL HOOK SECTION - END -->
+            <h3>global-btc-nodes</h3>
+            <p class="repo-desc" data-desc>Daily Bitcoin node and BTC-USD market data pipeline plus reproducible algorithmic-trading research scaffolding — Python, MIT</p>
+            <div class="chips" aria-label="Topics">
+              <span class="chip">algorithmic-trading</span><span class="chip">bitcoin</span><span class="chip">dataset</span><span class="chip">github-actions</span><span class="chip">market-data</span>
+            </div>
+            <div class="repo-meta">
+              <span class="m" title="Stars"><span class="live-dot" data-live></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span data-stars>0</span><span class="sr-only"> stars</span></span>
+              <span class="m" title="Forks"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7M12 13v4"/></svg><span data-forks>2</span><span class="sr-only"> forks</span></span>
+              <span class="m" data-lang>Python</span>
+              <span class="m" data-lic>MIT</span>
+              <span class="go" aria-hidden="true">view &#8594;</span>
+            </div>
+          </a>
+        </article>
 
-    <section id="projects" class="py-20 px-6 max-w-7xl mx-auto">
-        <div class="text-center mb-16">
-            <h2 class="text-3xl font-bold mb-2">Open Source Projects</h2>
-            <div class="w-20 h-1 bg-cyan-500 mx-auto"></div>
-        </div>
+        <article class="repo-card reveal" data-repo="build-your-own-trading-bot">
+          <a class="repo-link" href="https://github.com/virtualtradrs/build-your-own-trading-bot" target="_blank" rel="noopener">
+            <div class="repo-top"><span class="idx">/projects/02-build-your-own-trading-bot</span><span aria-hidden="true">&#8599;</span></div>
+            <div class="repo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="11" rx="2.5"/><path d="M12 8V5M10 5h4M8.5 13h.01M15.5 13h.01M9 16h6"/></svg>
+            </div>
+            <h3>build-your-own-trading-bot</h3>
+            <p class="repo-desc" data-desc>Curated, hand-checked roadmap for building an algorithmic trading bot from zero to paper trading — eight stages of free resources in the order you need them.</p>
+            <div class="chips" aria-label="Topics">
+              <span class="chip">algorithmic-trading</span><span class="chip">backtesting</span><span class="chip">learning-path</span><span class="chip">roadmap</span><span class="chip">trading-bot</span>
+            </div>
+            <div class="repo-meta">
+              <span class="m" title="Stars"><span class="live-dot" data-live></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span data-stars>0</span><span class="sr-only"> stars</span></span>
+              <span class="m" title="Forks"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7M12 13v4"/></svg><span data-forks>0</span><span class="sr-only"> forks</span></span>
+              <span class="m" data-lang>Python</span>
+              <span class="m" data-lic>MIT</span>
+              <span class="go" aria-hidden="true">view &#8594;</span>
+            </div>
+          </a>
+        </article>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <a href="https://github.com/virtualtradrs/global-btc-nodes" target="_blank" rel="noopener" class="glass p-8 rounded-3xl block">
-                <i class="fa-brands fa-bitcoin text-4xl text-cyan-400 mb-6"></i>
-                <h3 class="text-xl font-bold mb-3">global-btc-nodes</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">Daily Bitcoin node and BTC-USD market data pipeline plus reproducible algorithmic-trading research scaffolding — Python, MIT</p>
+        <article class="repo-card reveal" data-repo="cybersecurity-roadmap">
+          <a class="repo-link" href="https://github.com/virtualtradrs/cybersecurity-roadmap" target="_blank" rel="noopener">
+            <div class="repo-top"><span class="idx">/projects/03-cybersecurity-roadmap</span><span aria-hidden="true">&#8599;</span></div>
+            <div class="repo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg>
+            </div>
+            <h3>cybersecurity-roadmap</h3>
+            <p class="repo-desc" data-desc>A curated, step-by-step cybersecurity roadmap: what to learn in order to get into security work, with a hand-checked free resource for every stage.</p>
+            <div class="chips" aria-label="Topics">
+              <span class="chip">blue-team</span><span class="chip">cybersecurity</span><span class="chip">learning-path</span><span class="chip">roadmap</span><span class="chip">soc-analyst</span>
+            </div>
+            <div class="repo-meta">
+              <span class="m" title="Stars"><span class="live-dot" data-live></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span data-stars>1</span><span class="sr-only"> stars</span></span>
+              <span class="m" title="Forks"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7M12 13v4"/></svg><span data-forks>0</span><span class="sr-only"> forks</span></span>
+              <span class="m" data-lang>Python</span>
+              <span class="m" data-lic>MIT</span>
+              <span class="go" aria-hidden="true">view &#8594;</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="repo-card reveal" data-repo="ethical-hacking-roadmap">
+          <a class="repo-link" href="https://github.com/virtualtradrs/ethical-hacking-roadmap" target="_blank" rel="noopener">
+            <div class="repo-top"><span class="idx">/projects/04-ethical-hacking-roadmap</span><span aria-hidden="true">&#8599;</span></div>
+            <div class="repo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6z"/><circle cx="12" cy="11" r="1.6"/><path d="M12 12.6V16"/></svg>
+            </div>
+            <h3>ethical-hacking-roadmap</h3>
+            <p class="repo-desc" data-desc>A curated, legal, step-by-step ethical hacking roadmap from zero to responsible disclosure — eight stages with hand-checked labs and an ethics-first frame.</p>
+            <div class="chips" aria-label="Topics">
+              <span class="chip">ctf</span><span class="chip">cybersecurity</span><span class="chip">ethical-hacking</span><span class="chip">penetration-testing</span><span class="chip">responsible-disclosure</span>
+            </div>
+            <div class="repo-meta">
+              <span class="m" title="Stars"><span class="live-dot" data-live></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span data-stars>0</span><span class="sr-only"> stars</span></span>
+              <span class="m" title="Forks"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7M12 13v4"/></svg><span data-forks>0</span><span class="sr-only"> forks</span></span>
+              <span class="m" data-lang>Python</span>
+              <span class="m" data-lic>MIT</span>
+              <span class="go" aria-hidden="true">view &#8594;</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="repo-card reveal" data-repo="cybersecurity-skills">
+          <a class="repo-link" href="https://github.com/virtualtradrs/cybersecurity-skills" target="_blank" rel="noopener">
+            <div class="repo-top"><span class="idx">/projects/05-cybersecurity-skills</span><span aria-hidden="true">&#8599;</span></div>
+            <div class="repo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 6.5h11M9 12h11M9 17.5h11"/><path d="M3.6 6.5l1.3 1.3 2-2M3.6 12l1.3 1.3 2-2M3.6 17.5l1.3 1.3 2-2"/></svg>
+            </div>
+            <h3>cybersecurity-skills</h3>
+            <p class="repo-desc" data-desc>A skill-by-skill cybersecurity guide: what each core security skill requires at beginner, intermediate and advanced level, plus free resources to level up.</p>
+            <div class="chips" aria-label="Topics">
+              <span class="chip">blue-team</span><span class="chip">cloud-security</span><span class="chip">cybersecurity</span><span class="chip">linux</span><span class="chip">networking</span>
+            </div>
+            <div class="repo-meta">
+              <span class="m" title="Stars"><span class="live-dot" data-live></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span data-stars>0</span><span class="sr-only"> stars</span></span>
+              <span class="m" title="Forks"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7M12 13v4"/></svg><span data-forks>0</span><span class="sr-only"> forks</span></span>
+              <span class="m" data-lang>Python</span>
+              <span class="m" data-lic>MIT</span>
+              <span class="go" aria-hidden="true">view &#8594;</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="repo-card reveal" data-repo="virtualtradrs">
+          <a class="repo-link" href="https://github.com/virtualtradrs/virtualtradrs" target="_blank" rel="noopener">
+            <div class="repo-top"><span class="idx">/projects/06-virtualtradrs</span><span aria-hidden="true">&#8599;</span></div>
+            <div class="repo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8.5 8L4 12l4.5 4M15.5 8L20 12l-4.5 4M13.5 6l-3 12"/></svg>
+            </div>
+            <h3>virtualtradrs</h3>
+            <p class="repo-desc" data-desc>Virtual Traders — algorithmic trading, cybersecurity and AI systems</p>
+            <div class="chips" aria-label="Topics">
+              <span class="chip">algorithmic-trading</span><span class="chip">artificial-intelligence</span><span class="chip">bitcoin</span><span class="chip">cybersecurity</span><span class="chip">quantitative-finance</span>
+            </div>
+            <div class="repo-meta">
+              <span class="m" title="Stars"><span class="live-dot" data-live></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 9.7l5.8-.8z"/></svg><span data-stars>0</span><span class="sr-only"> stars</span></span>
+              <span class="m" title="Forks"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7M12 13v4"/></svg><span data-forks>0</span><span class="sr-only"> forks</span></span>
+              <span class="m" data-lang hidden></span>
+              <span class="m" data-lic hidden></span>
+              <span class="go" aria-hidden="true">view &#8594;</span>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 id="about-title">// what this profile is about</h2>
+        <span class="rule" aria-hidden="true"></span>
+      </div>
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <div class="k">/01 — trading</div>
+          <h3>Algorithmic trading systems</h3>
+          <p>Python pipelines that pull real market data, backtest a simple strategy and report the result honestly — including the runs where the strategy loses to plain buy-and-hold.</p>
+        </div>
+        <div class="about-card reveal">
+          <div class="k">/02 — security</div>
+          <h3>Cybersecurity learning paths</h3>
+          <p>Roadmaps that say what to learn and in what order, with a hand-checked free resource for every stage. Legal-only, ethics-first, and re-checked so the links still resolve.</p>
+        </div>
+        <div class="about-card reveal">
+          <div class="k">/03 — data &amp; CI</div>
+          <h3>Data pipelines and CI</h3>
+          <p>A daily job that commits the newest Bitcoin candle on its own, and CI workflows that re-check every link and README figure so the numbers on the page stay true.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TIMELINE ============ -->
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 id="timeline-title">// timeline</h2>
+        <span class="rule" aria-hidden="true"></span>
+        <span class="tag">real commits, real dates</span>
+      </div>
+      <div class="log reveal" role="log" aria-label="Milestones">
+        <div class="log-cmd"><span class="p">$</span> git log --oneline --decorate</div>
+        <div class="log-line"><span class="sha">8192d0b</span><span class="dt">2026-12-27</span><span class="msg"><span class="r">global-btc-nodes</span> — daily pipeline committed a new candle on its own (auto-update workflow)</span></div>
+        <div class="log-line"><span class="sha">c1868d7</span><span class="dt">2026-12-23</span><span class="msg"><span class="r">global-btc-nodes</span> — price and baseline equity charts added to the README (#19)</span></div>
+        <div class="log-line"><span class="sha">32f5782</span><span class="dt">2026-12-21</span><span class="msg"><span class="r">global-btc-nodes</span> — release v1.0.0 cut</span></div>
+        <div class="log-line"><span class="sha">5aa3ca4</span><span class="dt">2026-12-16</span><span class="msg"><span class="r">global-btc-nodes</span> — quickstart made true, scripts report what they actually do (#18)</span></div>
+        <div class="log-line"><span class="sha">a9bb02a</span><span class="dt">2026-12-16</span><span class="msg"><span class="r">4 roadmap repos</span> — dead links fixed, docs CI added, README structure completed</span></div>
+        <div class="log-line"><span class="sha">6f44ab9</span><span class="dt">2026-11-06</span><span class="msg"><span class="r">cybersecurity-skills</span> — skill-by-skill taxonomy published (8 skills with levels)</span></div>
+        <div class="log-line"><span class="sha">1e223ce</span><span class="dt">2026-10-16</span><span class="msg"><span class="r">ethical-hacking-roadmap</span> — 8-stage roadmap published (108 curl-verified links)</span></div>
+        <div class="log-line"><span class="sha">c1ca504</span><span class="dt">2026-10-16</span><span class="msg"><span class="r">cybersecurity-roadmap</span> — 8-stage roadmap published with LICENSE and docs</span></div>
+        <div class="log-line"><span class="sha">0f9d765</span><span class="dt">2026-10-16</span><span class="msg"><span class="r">build-your-own-trading-bot</span> — 8-stage roadmap imported (83 verified links)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 id="contact-title">// contact</h2>
+        <span class="rule" aria-hidden="true"></span>
+      </div>
+      <div class="contact reveal">
+        <div>
+          <h3>Say hello</h3>
+          <p>Questions about a repo, a bug in one of the pipelines, or a trading / security project you want to talk through — email is the fastest route. Everything I publish is on GitHub.</p>
+          <a class="mail" href="mailto:virtualtradrs@gmail.com">virtualtradrs@gmail.com</a>
+          <div class="cta-row">
+            <a class="btn" href="https://github.com/virtualtradrs" target="_blank" rel="noopener">github.com/virtualtradrs &#8599;</a>
+          </div>
+        </div>
+        <div class="share-box">
+          <p class="lbl">// share this page</p>
+          <div class="share">
+            <a href="https://wa.me/?text=Virtual%20Traders%20%E2%80%94%20trading%20systems%20and%20security%20tooling%20on%20GitHub%20https%3A%2F%2Fvirtualtradrs.github.io%2F" target="_blank" rel="noopener" aria-label="Share on WhatsApp">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.1 14.9l-.4-.2-3 .8.8-2.9-.2-.4A8 8 0 0 1 12 4zm-3.3 4.3c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2s.9 2.3 1 2.5c.2.2 1.7 2.8 4.3 3.8 2.2.8 2.6.7 3.1.6.5-.1 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.2-.4-2.2-1.4-.8-.8-1.3-1.7-1.4-2-.1-.2 0-.4.1-.5l.5-.6c.1-.2.2-.3.3-.5v-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4z"/></svg>
+              WhatsApp
             </a>
-
-            <a href="https://github.com/virtualtradrs/build-your-own-trading-bot" target="_blank" rel="noopener" class="glass p-8 rounded-3xl block">
-                <i class="fa-solid fa-robot text-4xl text-blue-500 mb-6"></i>
-                <h3 class="text-xl font-bold mb-3">build-your-own-trading-bot</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">Curated, hand-checked roadmap for building an algorithmic trading bot from zero to paper trading — eight stages of free resources in the order you need them.</p>
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fvirtualtradrs.github.io%2F" target="_blank" rel="noopener" aria-label="Share on LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V21H9z"/></svg>
+              LinkedIn
             </a>
-
-            <a href="https://github.com/virtualtradrs/cybersecurity-roadmap" target="_blank" rel="noopener" class="glass p-8 rounded-3xl block">
-                <i class="fa-solid fa-shield-halved text-4xl text-purple-500 mb-6"></i>
-                <h3 class="text-xl font-bold mb-3">cybersecurity-roadmap</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">A curated, step-by-step cybersecurity roadmap: what to learn in order to get into security work, with a hand-checked free resource for every stage.</p>
+            <a href="https://twitter.com/intent/tweet?text=Virtual%20Traders%20%E2%80%94%2015%20years%20building%20trading%20systems%20%26%20security%20tooling&url=https%3A%2F%2Fvirtualtradrs.github.io%2F" target="_blank" rel="noopener" aria-label="Share on X">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 3h3.2l-7 8 7.8 10h-5.9l-4.6-6-5.3 6H2.5l7.4-8.4L2.4 3h6l4.3 5.6zm-1.1 16h1.8L7.4 4.8H5.5z"/></svg>
+              X
             </a>
-
-            <a href="https://github.com/virtualtradrs/ethical-hacking-roadmap" target="_blank" rel="noopener" class="glass p-8 rounded-3xl block">
-                <i class="fa-solid fa-user-secret text-4xl text-cyan-400 mb-6"></i>
-                <h3 class="text-xl font-bold mb-3">ethical-hacking-roadmap</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">A curated, legal, step-by-step ethical hacking roadmap from zero to responsible disclosure — eight stages with hand-checked labs and an ethics-first frame.</p>
+            <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fvirtualtradrs.github.io%2F" target="_blank" rel="noopener" aria-label="Share on Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9V7c0-.8.2-1.2 1.3-1.2H17V3h-2.6C11.5 3 10 4.5 10 7v2H8v3h2v9h4v-9h2.6l.4-3z"/></svg>
+              Facebook
             </a>
-
-            <a href="https://github.com/virtualtradrs/cybersecurity-skills" target="_blank" rel="noopener" class="glass p-8 rounded-3xl block">
-                <i class="fa-solid fa-list-check text-4xl text-blue-500 mb-6"></i>
-                <h3 class="text-xl font-bold mb-3">cybersecurity-skills</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">A skill-by-skill cybersecurity guide: what each core security skill requires at beginner, intermediate and advanced level, plus free resources to level up.</p>
-            </a>
-
-            <a href="https://github.com/virtualtradrs/virtualtradrs" target="_blank" rel="noopener" class="glass p-8 rounded-3xl block">
-                <i class="fa-solid fa-code text-4xl text-purple-500 mb-6"></i>
-                <h3 class="text-xl font-bold mb-3">virtualtradrs</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">Virtual Traders — algorithmic trading, cybersecurity and AI systems</p>
-            </a>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
+</main>
 
-    <footer class="py-20 px-6 border-t border-white/10 bg-black/50">
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
-            <div>
-                <h2 class="text-3xl font-bold mb-4 italic">Ready to transform?</h2>
-                <p class="text-gray-500">Virtual Traders is pioneering the digital frontier.</p>
-            </div>
-            <div class="text-center md:text-right">
-                <p class="text-sm uppercase tracking-widest text-gray-400 mb-2">Direct Contact</p>
-                <a href="mailto:virtualtradrs@gmail.com" class="text-2xl font-bold text-cyan-400 hover:underline">virtualtradrs@gmail.com</a>
-                <div class="mt-4 flex justify-center md:justify-end gap-4 text-xl opacity-60">
-                    <i class="fa-brands fa-github hover:text-white cursor-pointer transition"></i>
-                    <i class="fa-brands fa-linkedin hover:text-white cursor-pointer transition"></i>
-                    <i class="fa-brands fa-twitter hover:text-white cursor-pointer transition"></i>
-                </div>
-            </div>
-        </div>
-        <div class="text-center mt-20 text-xs text-gray-600">
-            &copy; 2024 Virtual Traders. All rights reserved. Designed for Excellence.
-        </div>
-    </footer>
+<footer>
+  <div class="foot-in">
+    <span>&copy; 2026 Virtual Traders</span>
+    <span>static HTML &middot; no trackers &middot; no build step</span>
+    <span>
+      <a href="https://github.com/virtualtradrs" target="_blank" rel="noopener">GitHub</a> &middot;
+      <a href="mailto:virtualtradrs@gmail.com">email</a> &middot;
+      <a href="#top">back to top</a>
+    </span>
+  </div>
+</footer>
 
+<!-- ============ COMMAND PALETTE ============ -->
+<div class="pal-backdrop" id="palBackdrop"></div>
+<div class="pal" id="pal" role="dialog" aria-modal="true" aria-label="Command palette">
+  <div class="pal-head">
+    <span class="p" aria-hidden="true">&#8984;</span>
+    <input class="pal-input" id="palInput" type="text" placeholder="jump to a section or a repo…" aria-label="Search sections and repositories" autocomplete="off" spellcheck="false">
+  </div>
+  <ul class="pal-list" id="palList" role="listbox" aria-label="Results"></ul>
+  <div class="pal-foot" aria-hidden="true"><span><kbd>&#8593;</kbd><kbd>&#8595;</kbd> move</span><span><kbd>&#8629;</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (sel, root) { return (root || document).querySelector(sel); };
+  var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+
+  /* ---------------- reveal on scroll ---------------- */
+  var reveals = $$('.reveal');
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    reveals.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var revealObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    reveals.forEach(function (el) { revealObs.observe(el); });
+  }
+
+  /* ---------------- stats count-up ---------------- */
+  var statsEl = $('#stats');
+  function runCount(el) {
+    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+    var suffix = el.getAttribute('data-suffix') || '';
+    if (reduceMotion) { el.textContent = target + suffix; return; }
+    var start = null, dur = 1300;
+    function step(ts) {
+      if (start === null) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased) + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if (statsEl) {
+    if (reduceMotion || !('IntersectionObserver' in window)) {
+      $$('.num', statsEl).forEach(function (el) { el.textContent = (el.getAttribute('data-count') || '0') + (el.getAttribute('data-suffix') || ''); });
+    } else {
+      var statObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            $$('.num', statsEl).forEach(runCount);
+            statObs.disconnect();
+          }
+        });
+      }, { threshold: 0.35 });
+      statObs.observe(statsEl);
+    }
+  }
+
+  /* ---------------- hero boot typing ---------------- */
+  var bootEl = $('#boot');
+  var bootLines = [
+    { cmd: 'whoami', out: ['virtualtradrs — algorithmic trading · cybersecurity · AI systems'], cls: 'out cy' },
+    { cmd: 'cat experience.txt', out: ['15 years building trading systems & security tooling'], cls: 'out' },
+    { cmd: 'cat focus.txt', out: ['six open-source repos — run `ls` to list them'], cls: 'out dim' }
+  ];
+  function lineEl(html, cls) {
+    var d = document.createElement('div');
+    d.className = 'ln ' + (cls || '');
+    d.innerHTML = html;
+    return d;
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  function renderBootInstant() {
+    bootEl.innerHTML = '';
+    bootLines.forEach(function (b) {
+      bootEl.appendChild(lineEl('<span class="p">$</span> ' + esc(b.cmd), 'cmd'));
+      b.out.forEach(function (o) { bootEl.appendChild(lineEl(esc(o), b.cls)); });
+      bootEl.appendChild(lineEl('', 'gap'));
+    });
+  }
+  function typeBoot() {
+    bootEl.innerHTML = '';
+    var li = 0, ci = 0, outIdx = 0, curLine = null;
+    function tick() {
+      if (li >= bootLines.length) return;
+      var b = bootLines[li];
+      if (ci === 0) {
+        curLine = lineEl('<span class="p">$</span> <span class="typed"></span>', 'cmd');
+        bootEl.appendChild(curLine);
+      }
+      var typed = $('.typed', curLine);
+      if (ci < b.cmd.length) {
+        typed.textContent += b.cmd.charAt(ci);
+        ci++;
+        setTimeout(tick, 42);
+      } else if (outIdx < b.out.length) {
+        bootEl.appendChild(lineEl(esc(b.out[outIdx]), b.cls));
+        outIdx++;
+        setTimeout(tick, 130);
+      } else {
+        bootEl.appendChild(lineEl('', 'gap'));
+        li++; ci = 0; outIdx = 0;
+        setTimeout(tick, 190);
+      }
+    }
+    tick();
+  }
+  if (reduceMotion) renderBootInstant(); else typeBoot();
+
+  /* ---------------- terminal easter egg ---------------- */
+  var termForm = $('#termForm'), termInput = $('#termInput'), termCursor = $('#termCursor');
+  var repoList = $$('.repo-card').map(function (c) {
+    var a = $('.repo-link', c);
+    return { name: c.getAttribute('data-repo'), url: a ? a.getAttribute('href') : '#' };
+  });
+  function appendOut(html, cls) {
+    bootEl.appendChild(lineEl(html, cls || 'out'));
+  }
+  function runCommand(raw) {
+    var cmd = raw.trim();
+    if (!cmd) return;
+    bootEl.appendChild(lineEl('<span class="p">$</span> ' + esc(cmd), 'cmd'));
+    var parts = cmd.split(/\s+/), c = parts[0].toLowerCase();
+    if (c === 'help') {
+      appendOut('available: whoami · ls · cat experience.txt · clear · help', 'out dim');
+    } else if (c === 'whoami') {
+      appendOut('virtualtradrs — algorithmic trading · cybersecurity · AI systems', 'out cy');
+    } else if (c === 'ls') {
+      appendOut('repos/  (' + repoList.length + ')', 'out dim');
+      repoList.forEach(function (r) {
+        appendOut('  <a href="' + r.url + '" target="_blank" rel="noopener">' + esc(r.name) + '</a>', 'out');
+      });
+      appendOut('  <span class="dim">(click a name to open it on GitHub)</span>', 'out');
+    } else if (c === 'cat' && parts[1] === 'experience.txt') {
+      appendOut('15 years building trading systems & security tooling', 'out');
+    } else if (c === 'cat' && parts[1] === 'focus.txt') {
+      appendOut('six open-source repos — run `ls` to list them', 'out dim');
+    } else if (c === 'clear') {
+      bootEl.innerHTML = '';
+    } else if (c === 'sudo') {
+      appendOut('nice try — the repos are already open source.', 'out dim');
+    } else {
+      appendOut('command not found: ' + esc(cmd) + ' — type `help`', 'out dim');
+    }
+    bootEl.appendChild(lineEl('', 'gap'));
+    if (termInput) termInput.value = '';
+  }
+  if (termForm) {
+    termForm.addEventListener('submit', function (e) { e.preventDefault(); runCommand(termInput.value); });
+  }
+  if (termInput && termCursor) {
+    termInput.addEventListener('focus', function () { termCursor.style.display = 'none'; });
+    termInput.addEventListener('blur', function () { termCursor.style.display = ''; });
+  }
+
+  /* ---------------- live repo stats ---------------- */
+  var cards = $$('.repo-card');
+  cards.forEach(function (card) {
+    var name = card.getAttribute('data-repo');
+    var dot = $('[data-live]', card);
+    var url = 'https://api.github.com/repos/virtualtradrs/' + encodeURIComponent(name);
+    if (!window.fetch) { if (dot) dot.classList.add('live-off'); return; }
+    fetch(url, { headers: { 'Accept': 'application/vnd.github+json' } })
+      .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+      .then(function (data) {
+        var stars = $('[data-stars]', card), forks = $('[data-forks]', card);
+        if (stars && typeof data.stargazers_count === 'number') stars.textContent = data.stargazers_count;
+        if (forks && typeof data.forks_count === 'number') forks.textContent = data.forks_count;
+        var desc = $('[data-desc]', card);
+        if (desc && data.description) desc.textContent = data.description;
+        var lang = $('[data-lang]', card);
+        if (lang && data.language) { lang.textContent = data.language; lang.hidden = false; }
+        var lic = $('[data-lic]', card);
+        if (lic && data.license && data.license.spdx_id && data.license.spdx_id !== 'NOASSERTION') {
+          lic.textContent = data.license.spdx_id; lic.hidden = false;
+        }
+      })
+      .catch(function () { if (dot) dot.classList.add('live-off'); });
+  });
+
+  /* ---------------- card hover tilt + glow ---------------- */
+  if (!reduceMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    cards.forEach(function (card) {
+      card.addEventListener('mousemove', function (e) {
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width;
+        var y = (e.clientY - r.top) / r.height;
+        card.style.setProperty('--mx', (x * 100) + '%');
+        card.style.setProperty('--my', (y * 100) + '%');
+        card.style.transform = 'perspective(900px) rotateX(' + ((0.5 - y) * 5).toFixed(2) + 'deg) rotateY(' + ((x - 0.5) * 5).toFixed(2) + 'deg) translateY(-4px)';
+      });
+      card.addEventListener('mouseleave', function () { card.style.transform = ''; });
+    });
+  }
+
+  /* ---------------- matrix rain (hero background) ---------------- */
+  (function rain() {
+    var canvas = $('#rain');
+    if (!canvas || reduceMotion || !canvas.getContext) return;
+    if (window.innerWidth < 768) return;
+    var ctx = canvas.getContext('2d');
+    var chars = '01<>{}[]$#/=+*:.;abcdef0123456789';
+    var cols = 0, drops = [], fontPx = 14, last = 0, raf = null, visible = true;
+    function resize() {
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var w = canvas.clientWidth, h = canvas.clientHeight;
+      canvas.width = Math.floor(w * dpr);
+      canvas.height = Math.floor(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      cols = Math.max(1, Math.floor(w / fontPx));
+      drops = [];
+      for (var i = 0; i < cols; i++) drops.push(Math.random() * -40);
+    }
+    function draw(ts) {
+      raf = requestAnimationFrame(draw);
+      if (!visible) return;
+      if (ts - last < 66) return;
+      last = ts;
+      var w = canvas.clientWidth, h = canvas.clientHeight;
+      ctx.fillStyle = 'rgba(0,0,0,0.08)';
+      ctx.fillRect(0, 0, w, h);
+      ctx.font = fontPx + 'px "JetBrains Mono", monospace';
+      ctx.textBaseline = 'top';
+      for (var i = 0; i < cols; i++) {
+        var ch = chars.charAt(Math.floor(Math.random() * chars.length));
+        var x = i * fontPx, y = drops[i] * fontPx;
+        ctx.fillStyle = Math.random() < 0.06 ? 'rgba(200,255,230,0.9)' : 'rgba(0,255,136,0.75)';
+        ctx.fillText(ch, x, y);
+        if (y > h && Math.random() > 0.975) drops[i] = 0;
+        drops[i] += 1;
+      }
+    }
+    resize();
+    window.addEventListener('resize', function () { resize(); });
+    document.addEventListener('visibilitychange', function () { visible = !document.hidden; });
+    var heroEl = $('.hero');
+    if (heroEl && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        visible = entries[0].isIntersecting && !document.hidden;
+      }, { threshold: 0.02 }).observe(heroEl);
+    }
+    raf = requestAnimationFrame(draw);
+  })();
+
+  /* ---------------- command palette ---------------- */
+  var pal = $('#pal'), palBackdrop = $('#palBackdrop'), palInput = $('#palInput'), palList = $('#palList');
+  var palOpenBtn = $('#palOpen');
+  var lastFocus = null, activeIdx = 0, current = [];
+
+  var sectionItems = [
+    { kind: 'section', label: 'home', icon: '&#8962;', target: '#home' },
+    { kind: 'section', label: 'open source projects', icon: '&#9656;', target: '#projects' },
+    { kind: 'section', label: 'what this profile is about', icon: '&#9656;', target: '#about' },
+    { kind: 'section', label: 'timeline', icon: '&#9656;', target: '#timeline' },
+    { kind: 'section', label: 'contact', icon: '&#9656;', target: '#contact' }
+  ];
+  var repoItems = repoList.map(function (r) { return { kind: 'repo', label: r.name, icon: '&#9656;', url: r.url }; });
+  var allItems = sectionItems.concat(repoItems);
+
+  function filterItems(q) {
+    q = (q || '').trim().toLowerCase();
+    if (!q) return allItems;
+    return allItems.filter(function (it) { return it.label.toLowerCase().indexOf(q) !== -1 || it.kind.indexOf(q) !== -1; });
+  }
+  function renderPal() {
+    current = filterItems(palInput.value);
+    if (activeIdx >= current.length) activeIdx = Math.max(0, current.length - 1);
+    palList.innerHTML = '';
+    if (!current.length) {
+      var empty = document.createElement('div');
+      empty.className = 'pal-empty';
+      empty.textContent = 'nothing matched — try "projects", "timeline" or a repo name';
+      palList.appendChild(empty);
+      palInput.removeAttribute('aria-activedescendant');
+      return;
+    }
+    current.forEach(function (it, i) {
+      var li = document.createElement('li');
+      li.setAttribute('role', 'option');
+      li.id = 'pal-opt-' + i;
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'pal-item';
+      btn.setAttribute('aria-selected', i === activeIdx ? 'true' : 'false');
+      btn.innerHTML = '<span class="ic" aria-hidden="true">' + it.icon + '</span><span>' + esc(it.label) + '</span><span class="kind">' + it.kind + '</span>';
+      btn.addEventListener('click', function () { chooseItem(it); });
+      btn.addEventListener('mousemove', function () { if (activeIdx !== i) { activeIdx = i; markActive(); } });
+      li.appendChild(btn);
+      palList.appendChild(li);
+    });
+    markActive();
+  }
+  function markActive() {
+    $$('.pal-item', palList).forEach(function (b, i) {
+      b.setAttribute('aria-selected', i === activeIdx ? 'true' : 'false');
+      if (i === activeIdx) {
+        palInput.setAttribute('aria-activedescendant', 'pal-opt-' + i);
+        if (b.scrollIntoView) b.scrollIntoView({ block: 'nearest' });
+      }
+    });
+  }
+  function chooseItem(it) {
+    closePal();
+    if (it.kind === 'section') {
+      var el = document.querySelector(it.target);
+      if (el) el.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    } else if (it.url) {
+      window.open(it.url, '_blank', 'noopener');
+    }
+  }
+  function openPal() {
+    lastFocus = document.activeElement;
+    pal.classList.add('open');
+    palBackdrop.classList.add('open');
+    document.body.classList.add('pal-open');
+    palInput.value = '';
+    activeIdx = 0;
+    renderPal();
+    palInput.focus();
+  }
+  function closePal() {
+    if (!pal.classList.contains('open')) return;
+    pal.classList.remove('open');
+    palBackdrop.classList.remove('open');
+    document.body.classList.remove('pal-open');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  palInput.addEventListener('input', function () { activeIdx = 0; renderPal(); });
+  palBackdrop.addEventListener('click', closePal);
+  if (palOpenBtn) palOpenBtn.addEventListener('click', openPal);
+
+  document.addEventListener('keydown', function (e) {
+    var isPalOpen = pal.classList.contains('open');
+    var tag = (e.target && e.target.tagName) || '';
+    var typing = tag === 'INPUT' || tag === 'TEXTAREA' || (e.target && e.target.isContentEditable);
+
+    if ((e.key === 'k' && (e.metaKey || e.ctrlKey)) || (e.key === '/' && !typing)) {
+      e.preventDefault();
+      if (isPalOpen) closePal(); else openPal();
+      return;
+    }
+    if (e.key === 'Escape' && isPalOpen) { e.preventDefault(); closePal(); return; }
+    if (!isPalOpen) return;
+
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      if (current.length) { activeIdx = (activeIdx + 1) % current.length; markActive(); }
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      if (current.length) { activeIdx = (activeIdx - 1 + current.length) % current.length; markActive(); }
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      if (current[activeIdx]) chooseItem(current[activeIdx]);
+    } else if (e.key === 'Tab') {
+      e.preventDefault();
+      palInput.focus();
+    }
+  });
+})();
+</script>
 </body>
 </html>
